@@ -1,0 +1,18 @@
+title: "JobVayu: Auto Apply for Jobs"
+description: "Free Chrome extension to auto apply for jobs on LinkedIn Easy Apply, Naukri and Indeed. AI answers, review before submit, data stays in your browser."
+theme: jekyll-theme-cayman
+lang: en-IN
+url: "https://jobvayu-app.github.io"
+baseurl: "/auto-apply-jobs"
+logo: "/auto-apply-jobs/images/jobvayu-logo-128.png"
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+social:
+  name: JobVayu
+  links:
+    - https://jobvayu.com
+    - https://www.linkedin.com/company/jobvayu
+    - https://www.instagram.com/jobvayu/
+    - https://www.facebook.com/jobvayu
+    - https://www.youtube.com/@JobVayu
