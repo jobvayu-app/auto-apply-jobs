@@ -99,7 +99,7 @@ Your profile, resume and saved answers stay **in your browser**. Only the licenc
 ## Articles
 
 <!-- After each Medium article is published, add its link here -->
-- *How to Auto Apply for Jobs on LinkedIn, Naukri and Indeed in 2026* (Medium)
+- [How to Auto Apply for Jobs on LinkedIn, Naukri and Indeed in 2026](https://medium.com/@jobvayu/how-to-auto-apply-for-jobs-on-linkedin-naukri-and-indeed-in-2026-6d1b7a2fd286) (Medium)
 - *Naukri Auto Apply: How to Apply to Naukri Jobs Automatically (and Safely)* (Medium)
 - *Internship Auto Apply: A Student's Guide* (Medium)
 - *Auto Apply Job Bots on GitHub vs a Chrome Extension: Which Is Safer?* (Medium)
